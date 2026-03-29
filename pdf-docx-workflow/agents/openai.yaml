@@ -1,0 +1,4 @@
+interface:
+  display_name: "PDF/DOCX Workflow"
+  short_description: "Reliable PDF and Word file handling"
+  default_prompt: "Use $pdf-docx-workflow to inspect, edit, or verify PDF and DOCX files safely."
